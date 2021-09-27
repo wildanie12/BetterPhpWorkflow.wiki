@@ -1,2 +1,2 @@
-# Welcome to the BetterPhpWorkflow wiki!
+# Welcome 
 Disini anda dapat melihat saya mencoba menuliskan sesuatu di Github Wiki
